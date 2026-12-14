@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Langyumin — 个人主页</title>
+<meta name="description" content="Langyumin 的个人主页：开发者简历与作品集。">
+<meta name="author" content="Langyumin">
+<meta property="og:title" content="Langyumin — 个人主页">
+<meta property="og:description" content="开发者简历与作品集。">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#about">跳到主要内容</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#home" aria-label="返回顶部">
+      <span class="brand__mark">L</span>
+      <span class="brand__text">Langyumin</span>
+    </a>
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#about">关于</a>
+      <a href="#skills">技能</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow reveal">你好，我是</p>
+        <h1 class="hero__name reveal">Langyumin</h1>
+        <p class="hero__role reveal">全栈开发者 · 计算机科学</p>
+        <p class="hero__desc reveal">
+          我喜欢把复杂的想法做成简单好用的产品。目前专注 Web 应用与数据可视化，
+          也在持续研究 AI 工程化落地。
+        </p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary" href="mailto:3310672708@qq.com">发送邮件</a>
+          <a class="btn btn--ghost" href="https://github.com/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal" aria-hidden="true">
+        <div class="portrait">
+          <span class="portrait__letter">L</span>
+        </div>
+        <span class="chip chip--a">TypeScript</span>
+        <span class="chip chip--b">Python</span>
+        <span class="chip chip--c">React</span>
+      </div>
+    </div>
+    <a class="hero__scroll" href="#about" aria-label="向下滚动">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <p class="eyebrow reveal">关于我</p>
+      <h2 class="section__title reveal">写代码，也写清思路。</h2>
+
+      <div class="about">
+        <div class="about__body reveal">
+          <p>
+            我是 Langyumin，一名专注 Web 开发与工程实践的开发者。日常主要用
+            TypeScript 和 Python 工作，喜欢在性能、可维护性和用户体验之间找平衡点。
+          </p>
+          <p>
+            除了业务代码，我也会做一些开源小工具、写技术笔记，把踩过的坑整理成能复用的经验。
+            我相信好的工程不只是「能跑」，而是别人接手时不会头疼。
+          </p>
+        </div>
+
+        <dl class="facts reveal">
+          <div class="facts__row">
+            <dt>所在地</dt>
+            <dd>中国</dd>
+          </div>
+          <div class="facts__row">
+            <dt>当前状态</dt>
+            <dd><span class="dot" aria-hidden="true"></span>开放合作机会</dd>
+          </div>
+          <div class="facts__row">
+            <dt>关注方向</dt>
+            <dd>Web 架构 · AI 应用 · 数据可视化</dd>
+          </div>
+          <div class="facts__row">
+            <dt>语言</dt>
+            <dd>中文 · English</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section--soft" id="skills">
+    <div class="wrap">
+      <p class="eyebrow reveal">技能栈</p>
+      <h2 class="section__title reveal">每天都在用的工具。</h2>
+
+      <div class="skills">
+        <div class="skills__group reveal">
+          <h3>前端</h3>
+          <ul class="tags">
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Vue</li>
+            <li>HTML / CSS</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+
+        <div class="skills__group reveal">
+          <h3>后端与数据</h3>
+          <ul class="tags">
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>PostgreSQL</li>
+            <li>Redis</li>
+            <li>Docker</li>
+          </ul>
+        </div>
+
+        <div class="skills__group reveal">
+          <h3>工具与其他</h3>
+          <ul class="tags">
+            <li>Git</li>
+            <li>Linux</li>
+            <li>Vite</li>
+            <li>Figma</li>
+            <li>CI / CD</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <p class="eyebrow reveal">联系我</p>
+      <h2 class="section__title reveal">有想法？聊聊看。</h2>
+      <p class="section__lede reveal">
+        无论是项目合作、技术交流，还是单纯想打个招呼，都欢迎直接联系我。
+      </p>
+
+      <div class="cards">
+        <a class="card reveal" href="mailto:3310672708@qq.com">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.6 7 7.5 5.6a1.5 1.5 0 0 0 1.8 0L20.4 7"/></svg>
+          </span>
+          <span class="card__label">邮箱</span>
+          <span class="card__value">3310672708@qq.com</span>
+        </a>
+
+        <a class="card reveal" href="https://github.com/" target="_blank" rel="noopener">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          </span>
+          <span class="card__label">GitHub</span>
+          <span class="card__value">github.com/username</span>
+        </a>
+
+        <div class="card card--static reveal">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4 9 9 0 0 1-3.9-.9L3 21l1.9-5.4a8.2 8.2 0 0 1-.9-3.8A8.4 8.4 0 0 1 12.5 3a8.4 8.4 0 0 1 8.5 8.5Z"/></svg>
+          </span>
+          <span class="card__label">微信</span>
+          <span class="card__value">加我时请说明来意</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p>© <span id="year">2026</span> Langyumin</p>
+    <p class="foot__meta">用 HTML &amp; CSS 手写 · 托管于 GitHub Pages</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
