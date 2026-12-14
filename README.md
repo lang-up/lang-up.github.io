@@ -2,7 +2,7 @@
 
 一个单页个人主页 / 简历站点，手写 HTML + CSS + 原生 JS，零依赖、零构建步骤。
 
-**线上地址**：https://<你的用户名>.github.io/
+**线上地址**：https://lang-up.github.io/
 
 ---
 
@@ -46,14 +46,14 @@ python -m http.server 8000
 
 ## 部署
 
-仓库名必须是 `<用户名>.github.io`，推送后自动发布：
+仓库名必须是 `lang-up.github.io`，推送后自动发布：
 
 ```bash
 git init
 git add .
 git commit -m "init: personal homepage"
 git branch -M main
-git remote add origin git@github.com:<用户名>/<用户名>.github.io.git
+git remote add origin git@github.com:lang-up/lang-up.github.io.git
 git push -u origin main
 ```
 
